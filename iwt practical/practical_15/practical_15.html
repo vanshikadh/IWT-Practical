@@ -1,0 +1,276 @@
+<!DOCTYPE html> 
+
+<html> 
+<head> 
+
+<meta charset="UTF-8"> 
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+
+<title>Responsive News Portal</title> 
+
+<style> 
+
+* { 
+
+ margin: 0; 
+
+ padding: 0; 
+
+ box-sizing: border-box; 
+
+} 
+
+body { 
+
+ font-family: Arial, sans-serif; 
+
+ background: #f4f4f4; 
+
+} 
+
+header { 
+
+ background: #c62828; 
+
+ color: white; 
+
+ padding: 2vh 3vw; 
+
+ text-align: center; 
+
+} 
+
+nav { 
+
+ background: #222; 
+
+ padding: 1rem; 
+
+ text-align: center; 
+
+} 
+
+nav a { 
+
+ color: white; 
+
+ text-decoration: none; 
+
+ margin: 0 1rem; 
+
+} 
+
+.container { 
+
+ width: 90%; 
+
+ margin: 2vh auto; 
+
+} 
+
+.news-grid { 
+
+ display: grid; 
+
+ grid-template-columns: repeat(3, 1fr); 
+
+ gap: 2vw; 
+
+} 
+
+.card { 
+
+ background: white; 
+
+ padding: 1.5rem; 
+
+ border-radius: 10px; 
+
+ box-shadow: 0 2px 8px #ccc; 
+
+} 
+
+.card h2 { 
+
+ font-size: 1.4rem; 
+
+ margin-bottom: 1rem; 
+
+ color: #c62828; 
+
+} 
+
+.card p { 
+
+ font-size: 1rem; 
+
+ line-height: 1.6; 
+
+} 
+
+footer { 
+
+ background: #222; 
+
+ color: white; 
+
+ text-align: center; 
+
+ padding: 2vh; 
+
+ margin-top: 3vh; 
+
+} 
+
+/* Tablet breakpoint */ 
+
+@media (max-width: 768px) { 
+
+ .news-grid { 
+
+ grid-template-columns: repeat(2, 1fr); 
+
+ } 
+
+ nav a { 
+
+ margin: 0 0.5rem; 
+
+ } 
+
+ .card h2 { 
+
+ font-size: 1.2rem; 
+
+ } 
+
+} 
+
+/* Mobile breakpoint */ 
+
+@media (max-width: 480px) { 
+
+ .news-grid { 
+
+ grid-template-columns: 1fr; 
+
+ } 
+
+ header h1 { 
+
+ font-size: 1.6rem; 
+
+ } 
+
+ nav { 
+
+ display: flex; 
+
+ flex-direction: column; 
+
+ gap: 0.8rem; 
+
+ } 
+
+ .container { 
+
+ width: 95%; 
+
+ } 
+
+} 
+
+</style> 
+
+</head> 
+
+<body> 
+
+<header> 
+
+ <h1>Daily News Portal</h1> 
+
+ <p>Your source for the latest news and updates</p> 
+
+</header> 
+
+<nav> 
+
+ <a href="#">Home</a> 
+
+ <a href="#">National</a> 
+
+ <a href="#">World</a> 
+
+ <a href="#">Sports</a> 
+
+ <a href="#">Technology</a> 
+
+</nav> 
+
+<div class="container"> 
+
+ <div class="news-grid"> 
+
+ <div class="card"> 
+
+ <h2>National News</h2> 
+
+ <p>Latest updates and important events from across the country.</p> 
+
+ </div> 
+
+ <div class="card"> 
+
+ <h2>World News</h2> 
+
+ <p>Stay informed about international events and global developments.</p> 
+
+ </div> 
+
+ <div class="card"> 
+
+ <h2>Sports News</h2> 
+
+ <p>Get the latest scores, sports events, and team updates.</p> 
+
+ </div> 
+
+ <div class="card"> 
+
+ <h2>Technology</h2> 
+
+ <p>Discover new innovations, gadgets, and technology trends.</p> 
+
+ </div> 
+
+ <div class="card"> 
+
+ <h2>Business News</h2> 
+
+ <p>Updates about markets, economy, companies, and finance.</p> 
+
+ </div> 
+
+ <div class="card"> 
+
+ <h2>Entertainment</h2> 
+
+ <p>Latest movies, celebrities, music, and entertainment news.</p> 
+
+ </div> 
+
+ </div> 
+
+</div> 
+
+<footer> 
+
+ <p>&copy; 2026 Daily News Portal | All Rights Reserved</p> 
+
+</footer> 
+
+</body> 
+
+</html> 

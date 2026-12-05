@@ -1,0 +1,4 @@
+Practical No. 15
+Aim:
+To create a responsive news portal webpage that works across mobile phones, tablets, and desktops
+ using viewport units, relative units, breakpoints, and CSS media queries.

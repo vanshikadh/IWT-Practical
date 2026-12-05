@@ -1,0 +1,4 @@
+Practical No. 20
+Aim:
+To identify and correct HTML and CSS errors in a college website using Browser Developer Tools,
+ fix alignment issues and broken links, and validate the corrected HTML and CSS code.

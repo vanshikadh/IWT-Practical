@@ -1,0 +1,4 @@
+Practical No. 16
+Aim:
+To develop a webpage using CSS pseudo-classes and pseudo-elements, including ::before and ::after, 
+to insert decorative or functional content without modifying the HTML structure.

@@ -1,0 +1,4 @@
+Practical No. 8
+Aim:
+To prepare an online college course webpage using suitable HTML5 meta tags, favicon, 
+page title, semantic elements, headings, and basic SEO practices.

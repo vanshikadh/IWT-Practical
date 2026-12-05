@@ -1,0 +1,4 @@
+Practical No. 12
+Aim:
+To create a student profile webpage demonstrating CSS element, class,
+ ID, attribute, and combined selectors, along with CSS specificity and inheritance.

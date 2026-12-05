@@ -1,0 +1,4 @@
+Practical No. 7
+Aim:
+To enhance the student registration form by implementing HTML5 form validation using attributes such as required, pattern, min, max, minlength, maxlength, type="email", 
+and other appropriate validation attributes.

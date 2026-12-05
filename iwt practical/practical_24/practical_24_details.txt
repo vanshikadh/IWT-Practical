@@ -1,0 +1,4 @@
+Practical No. 24
+Aim
+To develop and deploy a complete responsive college website as a mini project by integrating HTML5,
+ CSS3, Bootstrap, website testing, optimization, and deployment techniques.

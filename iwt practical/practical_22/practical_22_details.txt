@@ -1,0 +1,4 @@
+Practical No. 22
+Aim:
+To deploy a tested and optimized static website on GitHub Pages by creating and configuring 
+a GitHub repository, uploading the required website files, and publishing the website online.

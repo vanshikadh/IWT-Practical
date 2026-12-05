@@ -1,0 +1,35 @@
+
+/* Universal Selector */
+* {
+    box-sizing: border-box;
+}
+
+/* Element Selector */
+h3 {
+    color: purple;
+    font-size: 24px;
+}
+
+/* Class Selector */
+.box {
+    background-color: lightyellow;
+    width: 80%;
+    margin: 20px auto;
+    padding: 25px;
+    border: 2px solid orange;
+    border-radius: 10px;
+}
+
+/* Descendant Selector */
+.box p {
+    color: brown;
+    font-size: 16px;
+    text-align: justify;
+}
+
+/* Basic Text Styling */
+.box h3 {
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}

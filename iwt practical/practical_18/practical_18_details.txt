@@ -1,0 +1,4 @@
+Practical No. 18
+Aim:
+To develop a responsive webpage layout using the Bootstrap Grid System and Utility Classes for arranging
+ content, spacing, alignment, and styling.

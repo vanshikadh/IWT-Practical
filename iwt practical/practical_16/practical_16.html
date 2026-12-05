@@ -1,0 +1,165 @@
+<!DOCTYPE html> 
+
+<html> 
+
+<head> 
+
+ <title>Pseudo Classes and Elements</title> 
+
+ <style> 
+
+ body { 
+
+ font-family: Arial, sans-serif; 
+
+ background: #f2f2f2; 
+
+ text-align: center; 
+
+ padding: 20px; 
+
+ } 
+
+ h1 { 
+
+ color: darkblue; 
+
+ } 
+
+ h1::before { 
+
+ content: "★ "; 
+
+ color: orange; 
+
+ } 
+
+ h1::after { 
+
+ content: " ★"; 
+
+ color: orange; 
+
+ } 
+
+ .card { 
+
+ background: white; 
+
+ padding: 20px; 
+
+ margin: 20px auto; 
+
+ width: 80%; 
+
+ border-radius: 10px; 
+
+ } 
+
+ .card::before { 
+
+ content: "NEWS"; 
+
+ background: red; 
+
+ color: white; 
+
+ padding: 5px 10px; 
+
+ border-radius: 5px; 
+
+ } 
+
+ p::first-letter { 
+
+ font-size: 30px; 
+
+ color: red; 
+
+ } 
+
+ button { 
+
+ background: blue; 
+
+ color: white; 
+
+ padding: 10px 20px; 
+
+ border: none; 
+
+ border-radius: 5px; 
+
+ cursor: pointer; 
+
+ } 
+
+ button:hover { 
+
+ background: green; 
+
+ } 
+
+ a:visited { 
+
+ color: purple; 
+
+ } 
+
+ li:first-child { 
+
+ color: red; 
+
+ } 
+
+ li:last-child { 
+
+ color: green;} 
+
+ li:nth-child(2) { 
+
+ color: blue;} 
+
+ button::after { 
+
+ content: " →";} 
+
+ </style> 
+
+</head> 
+
+<body> 
+
+ <h1>CSS Pseudo Classes and Elements</h1> 
+
+ <div class="card"> 
+
+ <h2>Welcome to My Webpage</h2> 
+
+ <p> 
+
+ CSS pseudo classes and pseudo elements are used 
+
+ to style elements and add decorative content. 
+
+ </p> 
+
+ </div> 
+
+ <h2>Latest News</h2> 
+
+ <ul> 
+
+ <li>National News</li> 
+
+ <li>Sports News</li> 
+
+ <li>Technology News</li> 
+
+ </ul> 
+
+ <button>Read More</button> 
+
+</body> 
+
+</html> 

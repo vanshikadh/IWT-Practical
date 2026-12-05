@@ -1,0 +1,4 @@
+Practical No. 17
+Aim:
+To develop a website by applying CSS transforms, transitions, and keyframe animations to images, buttons, cards
+, and other interface elements to make the webpage attractive and interactive.

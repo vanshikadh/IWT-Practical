@@ -1,0 +1,4 @@
+Practical No. 21
+Aim:
+To test a responsive college event webpage on different browsers and screen sizes, identify compatibility issues, 
+and optimize images, CSS, and media resources to improve webpage loading performance.

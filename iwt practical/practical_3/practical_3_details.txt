@@ -1,0 +1,4 @@
+Practical No. 3
+Aim
+To build a department webpage using semantic HTML5 elements such as <header>, <nav>, <section>, 
+<article>, <aside>, and <footer>.

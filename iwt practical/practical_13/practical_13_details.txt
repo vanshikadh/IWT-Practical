@@ -1,0 +1,4 @@
+Practical No. 13
+Aim:
+To design a product/service card layout using CSS margins, 
+padding, borders, backgrounds, width, height, and the box-sizing property.
